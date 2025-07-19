@@ -1,3 +1,5 @@
+# ~/msc/YukkiMusic/utils/sys.py
+
 #
 # Copyright (C) 2024-2025 by TheTeamVivek@Github, < https://github.com/TheTeamVivek >.
 #
@@ -11,7 +13,9 @@ import time
 
 import psutil
 
-from YukkiMusic.misc import _boot_
+# --- PERUBAHAN PENTING DI SINI ---
+from YukkiMusic import _boot_ # <--- UBAH BARIS INI! Impor _boot_ langsung dari YukkiMusic
+# --- AKHIR PERUBAHAN ---
 
 from .decorators.asyncify import asyncify
 from .formatters import get_readable_time
