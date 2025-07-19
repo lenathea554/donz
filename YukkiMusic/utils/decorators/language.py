@@ -1,3 +1,5 @@
+# ~/msc/YukkiMusic/utils/decorators/language.py
+
 #
 # Copyright (C) 2024-2025 by TheTeamVivek@Github, < https://github.com/TheTeamVivek >.
 #
@@ -10,7 +12,9 @@
 from pyrogram.enums import ChatType
 
 from strings import get_string
-from YukkiMusic.misc import SUDOERS
+# --- PERUBAHAN PENTING DI SINI ---
+from YukkiMusic import SUDOERS # <--- GANTI IMPORNYA KE SINI!
+# --- AKHIR PERUBAHAN ---
 from YukkiMusic.utils.database import (
     get_lang,
     is_commanddelete_on,
