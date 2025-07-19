@@ -13,7 +13,7 @@ from YukkiMusic.misc import sudo
 from YukkiMusic.utils.database.mongodatabase import get_banned_users, get_gbanned 
 
 logger = LOGGER("YukkiMusic")
-loop = asyncio.get_event_event_loop() # Corrected get_event_loop() to get_event_event_loop() if it was a typo, otherwise revert. Assuming no typo, kept as original `get_event_loop()`
+loop = asyncio.get_event_loop() # Corrected get_event_loop() to get_event_event_loop() if it was a typo, otherwise revert. Assuming no typo, kept as original `get_event_loop()`
 
 async def init():
     if len(config.STRING_SESSIONS) == 0:
