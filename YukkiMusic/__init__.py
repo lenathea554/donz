@@ -1,14 +1,9 @@
-#
-# Copyright (C) 2024-2025 by TheTeamVivek@Github, < https://github.com/TheTeamVivek >.
-#
-# This file is part of < https://github.com/TheTeamVivek/YukkiMusic > project,
-# and is released under the MIT License.
-# Please see < https://github.com/TheTeamVivek/YukkiMusic/blob/master/LICENSE >
-#
-# All rights reserved.
+# ~/msc/YukkiMusic/__init__.py
+
 import asyncio as _asyncio
 
 import uvloop as _uvloop
+import time # <--- TAMBAHKAN INI UNTUK MENGGUNAKAN time.time()
 
 _asyncio.set_event_loop_policy(_uvloop.EventLoopPolicy())  # noqa
 
@@ -21,6 +16,7 @@ from YukkiMusic.core.userbot import Userbot # Import the Userbot class
 app = YukkiBot()
 userbot = Userbot() # Instantiate Userbot here
 SUDOERS = set() # Define SUDOERS here. It will be populated later in __main__.py's init() or misc.py's sudo()
+_boot_ = time.time() # <--- TAMBAHKAN BARIS INI UNTUK MENDIFINISIKAN _boot_
 # --- End of core object definition ---
 
 from YukkiMusic.misc import dbb, heroku # Now import misc after core objects are defined
@@ -34,7 +30,7 @@ dirr()
 git()
 
 # Initialize Memory DB (dbb from misc.py)
-dbb() 
+dbb()
 
 # Heroku APP (heroku from misc.py)
 heroku()
