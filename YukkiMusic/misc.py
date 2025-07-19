@@ -8,7 +8,7 @@ from pyrogram import filters
 import config
 from YukkiMusic.utils.database.mongodatabase import get_sudoers, add_sudo, remove_sudo # Import SQLite functions
 
-SUDOERS = filters.user()
+#SUDOERS = filters.user()
 
 
 HAPP = None
