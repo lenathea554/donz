@@ -20,7 +20,7 @@ from config import BANNED_USERS, START_IMG_URL
 from config.config import OWNER_ID
 from strings import command, get_command, get_string
 from YukkiMusic import app
-from YukkiMusic.misc import SUDOERS, _boot_
+from YukkiMusic import SUDOERS, _boot_
 from YukkiMusic.platforms import telegram, youtube
 from YukkiMusic.plugins.bot.help import paginate_modules
 from YukkiMusic.plugins.play.playlist import del_plist_msg
